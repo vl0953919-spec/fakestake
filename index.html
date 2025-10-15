@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FakeStake - Juegos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎰 FakeStake</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="pago.html" class="depositar">Depositar</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Juegos Simulados</h2>
+    <div class="games-grid">
+      <div class="game-card" id="slots">
+        <h3>Tragamonedas</h3>
+        <div class="output" id="slots-output">🎲🎲🎲</div>
+        <button onclick="playSlots()">Girar</button>
+      </div>
+      <div class="game-card" id="roulette">
+        <h3>Ruleta</h3>
+        <div class="output" id="roulette-output">🎯</div>
+        <button onclick="playRoulette()">Girar</button>
+      </div>
+      <div class="game-card" id="cards">
+        <h3>Cartas</h3>
+        <div class="output" id="cards-output">🃏</div>
+        <button onclick="playCards()">Jugar</button>
+      </div>
+      <div class="game-card" id="dice">
+        <h3>Dados</h3>
+        <div class="output" id="dice-output">🎲</div>
+        <button onclick="playDice()">Lanzar</button>
+      </div>
+      <div class="game-card" id="coin">
+        <h3>Moneda</h3>
+        <div class="output" id="coin-output">🪙</div>
+        <button onclick="playCoin()">Lanzar</button>
+      </div>
+      <div class="game-card" id="crash">
+        <h3>Crash</h3>
+        <div class="output" id="crash-output">🚀 1.00x</div>
+        <button onclick="playCrash()">Iniciar</button>
+      </div>
+      <div class="game-card" id="blackjack">
+        <h3>Mini Blackjack</h3>
+        <div class="output" id="blackjack-output">🂡🂱</div>
+        <button onclick="playBlackjack()">Jugar</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

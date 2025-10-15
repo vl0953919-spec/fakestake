@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FakeStake - Pago</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💳 FakeStake Pago</h1>
+  </header>
+  <main class="pago">
+    <form id="payment-form">
+      <h2>Simular Pago</h2>
+      <label>Nombre en la tarjeta:</label>
+      <input type="text" required>
+      <label>Número de tarjeta:</label>
+      <input type="text" maxlength="16" required>
+      <label>Fecha de expiración:</label>
+      <input type="month" required>
+      <label>CVV:</label>
+      <input type="password" maxlength="3" required>
+      <button type="submit">Confirmar compra</button>
+    </form>
+    <div id="message" class="hidden"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
